@@ -1,8 +1,8 @@
 /**
- * Zett5R+S GitHub Pages PWA Service Worker
+ * 5R+S HO GitHub Pages PWA Service Worker
  * Hanya men-cache shell statis lokal GitHub Pages; tidak mencegat traffic cross-origin GAS.
  */
-var CACHE_NAME = "zett5r-pwa-shell-v1";
+var CACHE_NAME = "5rs-ho-pwa-shell-v2";
 var SHELL_ASSETS = [
   "./",
   "./index.html",
