@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Zett5R+S - Region Kaltim 2</title>
-  <meta name="description" content="Enterprise System Monitoring 5R+S Terintegrasi - Region Kaltim 2">
+  <title>5R+S HO - Region Kaltim 2</title>
+  <meta name="description" content="Enterprise System Monitoring 5R+S HO Terintegrasi - Region Kaltim 2">
   <meta name="theme-color" content="#1d4ed8">
 
   <!-- PWA Meta Tags (Android & iOS) -->
@@ -12,7 +12,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Zett5R+S">
+  <meta name="apple-mobile-web-app-title" content="5R+S HO">
   <link rel="apple-touch-icon" href="./icons/icon-192.png">
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
   <link rel="icon" type="image/png" sizes="512x512" href="./icons/icon-512.png">
@@ -82,20 +82,31 @@
       pointer-events: none;
     }
     .splash-logo {
-      width: 84px;
-      height: 84px;
-      border-radius: 22px;
+      width: 96px;
+      height: 96px;
+      border-radius: 24px;
       background: rgba(255, 255, 255, 0.14);
       border: 1px solid rgba(255, 255, 255, 0.25);
       box-shadow: 0 20px 40px -12px rgba(15, 23, 42, 0.45);
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-      font-size: 32px;
-      font-weight: 900;
-      letter-spacing: -0.04em;
+      line-height: 1.05;
       margin-bottom: 20px;
       position: relative;
+    }
+    .splash-logo-main {
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+    }
+    .splash-logo-sub {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      color: #bfdbfe;
+      margin-top: 3px;
     }
     .splash-logo::after {
       content: "";
@@ -242,8 +253,11 @@
 
   <!-- Splash Screen -->
   <div id="splash-screen" role="status" aria-live="polite">
-    <div class="splash-logo">5R</div>
-    <div class="splash-title">Zett5R+S Monitoring</div>
+    <div class="splash-logo">
+      <span class="splash-logo-main">5R+S</span>
+      <span class="splash-logo-sub">HO</span>
+    </div>
+    <div class="splash-title">5R+S HO</div>
     <div class="splash-subtitle">REGION <span>KALTIM 2</span></div>
     <div class="spinner" aria-label="Memuat aplikasi"></div>
   </div>
@@ -252,7 +266,7 @@
   <div id="offline-screen" class="overlay-screen">
     <div class="overlay-card">
       <h2>Koneksi Internet Terputus</h2>
-      <p>Aplikasi Zett5R+S membutuhkan koneksi internet untuk terhubung ke Google Sheets dan layanan AI. Pastikan jaringan Anda aktif lalu muat ulang.</p>
+      <p>Aplikasi 5R+S HO membutuhkan koneksi internet untuk terhubung ke Google Sheets dan layanan AI. Pastikan jaringan Anda aktif lalu muat ulang.</p>
       <button class="btn-primary" onclick="reloadApp()">Coba Muat Ulang</button>
     </div>
   </div>
@@ -269,7 +283,7 @@
   <div class="app-shell">
     <iframe
       id="app-frame"
-      title="Zett5R+S - Monitoring System"
+      title="5R+S HO - Monitoring System"
       allow="camera; microphone; geolocation; clipboard-read; clipboard-write; fullscreen"
       allowfullscreen
       referrerpolicy="no-referrer-when-downgrade"
@@ -278,9 +292,9 @@
 
   <!-- PWA Install Prompt Bar -->
   <div id="pwa-install-bar" role="dialog" aria-label="Install Aplikasi">
-    <div class="install-icon">5R</div>
+    <div class="install-icon" style="font-size:11px;line-height:1.1;flex-direction:column;"><span>5R+S</span><span style="font-size:9px;color:#bfdbfe;">HO</span></div>
     <div class="install-text">
-      <strong>Install Zett5R+S</strong>
+      <strong>Install 5R+S HO</strong>
       <span id="pwa-install-hint">Akses lebih cepat dari layar utama HP Anda</span>
     </div>
     <div class="install-actions">
