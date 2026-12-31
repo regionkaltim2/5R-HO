@@ -1,7 +1,7 @@
 {
-  "name": "Zett5R+S - Region Kaltim 2",
-  "short_name": "Zett5R+S",
-  "description": "Enterprise System Monitoring 5R+S & Temuan Terintegrasi - Region Kaltim 2",
+  "name": "5R+S HO - Region Kaltim 2",
+  "short_name": "5R+S HO",
+  "description": "Enterprise System Monitoring 5R+S HO & Temuan Terintegrasi - Region Kaltim 2",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
